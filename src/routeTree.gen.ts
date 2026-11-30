@@ -15,7 +15,9 @@ import { Route as PublicIndexRouteImport } from './routes/_public/index'
 import { Route as PublicAvisoLegalRouteImport } from './routes/_public/aviso-legal'
 import { Route as PublicContactoRouteImport } from './routes/_public/contacto'
 import { Route as PublicDesahuciosAlicanteRouteImport } from './routes/_public/desahucios-alicante'
+import { Route as PublicDesahuciosBenidormRouteImport } from './routes/_public/desahucios-benidorm'
 import { Route as PublicEjecucionesJudicialesAlicanteRouteImport } from './routes/_public/ejecuciones-judiciales-alicante'
+import { Route as PublicEjecucionesJudicialesBenidormRouteImport } from './routes/_public/ejecuciones-judiciales-benidorm'
 import { Route as PublicGestionarEjecucionesConProcuradorRouteImport } from './routes/_public/gestionar-ejecuciones-con-procurador'
 import { Route as PublicPoliticaCookiesRouteImport } from './routes/_public/politica-cookies'
 import { Route as PublicPoliticaPrivacidadRouteImport } from './routes/_public/politica-privacidad'
@@ -35,6 +37,7 @@ import { Route as PublicProcuradorProvinciaAlicanteRouteImport } from './routes/
 import { Route as PublicServiciosRouteImport } from './routes/_public/servicios'
 import { Route as PublicSobreNosotrosRouteImport } from './routes/_public/sobre-nosotros'
 import { Route as PublicSubastasJudicialesAlicanteRouteImport } from './routes/_public/subastas-judiciales-alicante'
+import { Route as PublicSubastasJudicialesBenidormRouteImport } from './routes/_public/subastas-judiciales-benidorm'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
 import { Route as AdminSeoRouteImport } from './routes/admin.seo'
 import { Route as AdminStatsRouteImport } from './routes/admin.stats'
@@ -77,10 +80,22 @@ const PublicDesahuciosAlicanteRoute =
     path: '/desahucios-alicante',
     getParentRoute: () => PublicRoute,
   } as any)
+const PublicDesahuciosBenidormRoute =
+  PublicDesahuciosBenidormRouteImport.update({
+    id: '/desahucios-benidorm',
+    path: '/desahucios-benidorm',
+    getParentRoute: () => PublicRoute,
+  } as any)
 const PublicEjecucionesJudicialesAlicanteRoute =
   PublicEjecucionesJudicialesAlicanteRouteImport.update({
     id: '/ejecuciones-judiciales-alicante',
     path: '/ejecuciones-judiciales-alicante',
+    getParentRoute: () => PublicRoute,
+  } as any)
+const PublicEjecucionesJudicialesBenidormRoute =
+  PublicEjecucionesJudicialesBenidormRouteImport.update({
+    id: '/ejecuciones-judiciales-benidorm',
+    path: '/ejecuciones-judiciales-benidorm',
     getParentRoute: () => PublicRoute,
   } as any)
 const PublicGestionarEjecucionesConProcuradorRoute =
@@ -191,6 +206,12 @@ const PublicSubastasJudicialesAlicanteRoute =
     path: '/subastas-judiciales-alicante',
     getParentRoute: () => PublicRoute,
   } as any)
+const PublicSubastasJudicialesBenidormRoute =
+  PublicSubastasJudicialesBenidormRouteImport.update({
+    id: '/subastas-judiciales-benidorm',
+    path: '/subastas-judiciales-benidorm',
+    getParentRoute: () => PublicRoute,
+  } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -253,7 +274,9 @@ export interface FileRoutesByFullPath {
   '/aviso-legal': typeof PublicAvisoLegalRoute
   '/contacto': typeof PublicContactoRoute
   '/desahucios-alicante': typeof PublicDesahuciosAlicanteRoute
+  '/desahucios-benidorm': typeof PublicDesahuciosBenidormRoute
   '/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
+  '/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
   '/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
@@ -273,6 +296,7 @@ export interface FileRoutesByFullPath {
   '/servicios': typeof PublicServiciosRoute
   '/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
+  '/subastas-judiciales-benidorm': typeof PublicSubastasJudicialesBenidormRoute
   '/admin/seo': typeof AdminSeoRoute
   '/admin/stats': typeof AdminStatsRoute
   '/admin/login': typeof AdminLoginRoute
@@ -289,7 +313,9 @@ export interface FileRoutesByTo {
   '/aviso-legal': typeof PublicAvisoLegalRoute
   '/contacto': typeof PublicContactoRoute
   '/desahucios-alicante': typeof PublicDesahuciosAlicanteRoute
+  '/desahucios-benidorm': typeof PublicDesahuciosBenidormRoute
   '/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
+  '/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
   '/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
@@ -309,6 +335,7 @@ export interface FileRoutesByTo {
   '/servicios': typeof PublicServiciosRoute
   '/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
+  '/subastas-judiciales-benidorm': typeof PublicSubastasJudicialesBenidormRoute
   '/admin/seo': typeof AdminSeoRoute
   '/admin/stats': typeof AdminStatsRoute
   '/admin/login': typeof AdminLoginRoute
@@ -329,7 +356,9 @@ export interface FileRoutesById {
   '/_public/aviso-legal': typeof PublicAvisoLegalRoute
   '/_public/contacto': typeof PublicContactoRoute
   '/_public/desahucios-alicante': typeof PublicDesahuciosAlicanteRoute
+  '/_public/desahucios-benidorm': typeof PublicDesahuciosBenidormRoute
   '/_public/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
+  '/_public/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/_public/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
   '/_public/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/_public/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
@@ -349,6 +378,7 @@ export interface FileRoutesById {
   '/_public/servicios': typeof PublicServiciosRoute
   '/_public/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/_public/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
+  '/_public/subastas-judiciales-benidorm': typeof PublicSubastasJudicialesBenidormRoute
   '/admin/seo': typeof AdminSeoRoute
   '/admin/stats': typeof AdminStatsRoute
   '/admin_/login': typeof AdminLoginRoute
@@ -370,7 +400,9 @@ export interface FileRouteTypes {
     | '/aviso-legal'
     | '/contacto'
     | '/desahucios-alicante'
+    | '/desahucios-benidorm'
     | '/ejecuciones-judiciales-alicante'
+    | '/ejecuciones-judiciales-benidorm'
     | '/gestionar-ejecuciones-con-procurador'
     | '/politica-cookies'
     | '/politica-privacidad'
@@ -390,6 +422,7 @@ export interface FileRouteTypes {
     | '/servicios'
     | '/sobre-nosotros'
     | '/subastas-judiciales-alicante'
+    | '/subastas-judiciales-benidorm'
     | '/admin/seo'
     | '/admin/stats'
     | '/admin/login'
@@ -406,7 +439,9 @@ export interface FileRouteTypes {
     | '/aviso-legal'
     | '/contacto'
     | '/desahucios-alicante'
+    | '/desahucios-benidorm'
     | '/ejecuciones-judiciales-alicante'
+    | '/ejecuciones-judiciales-benidorm'
     | '/gestionar-ejecuciones-con-procurador'
     | '/politica-cookies'
     | '/politica-privacidad'
@@ -426,6 +461,7 @@ export interface FileRouteTypes {
     | '/servicios'
     | '/sobre-nosotros'
     | '/subastas-judiciales-alicante'
+    | '/subastas-judiciales-benidorm'
     | '/admin/seo'
     | '/admin/stats'
     | '/admin/login'
@@ -445,7 +481,9 @@ export interface FileRouteTypes {
     | '/_public/aviso-legal'
     | '/_public/contacto'
     | '/_public/desahucios-alicante'
+    | '/_public/desahucios-benidorm'
     | '/_public/ejecuciones-judiciales-alicante'
+    | '/_public/ejecuciones-judiciales-benidorm'
     | '/_public/gestionar-ejecuciones-con-procurador'
     | '/_public/politica-cookies'
     | '/_public/politica-privacidad'
@@ -465,6 +503,7 @@ export interface FileRouteTypes {
     | '/_public/servicios'
     | '/_public/sobre-nosotros'
     | '/_public/subastas-judiciales-alicante'
+    | '/_public/subastas-judiciales-benidorm'
     | '/admin/seo'
     | '/admin/stats'
     | '/admin_/login'
@@ -529,11 +568,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PublicDesahuciosAlicanteRouteImport
       parentRoute: typeof PublicRoute
     }
+    '/_public/desahucios-benidorm': {
+      id: '/_public/desahucios-benidorm'
+      path: '/desahucios-benidorm'
+      fullPath: '/desahucios-benidorm'
+      preLoaderRoute: typeof PublicDesahuciosBenidormRouteImport
+      parentRoute: typeof PublicRoute
+    }
     '/_public/ejecuciones-judiciales-alicante': {
       id: '/_public/ejecuciones-judiciales-alicante'
       path: '/ejecuciones-judiciales-alicante'
       fullPath: '/ejecuciones-judiciales-alicante'
       preLoaderRoute: typeof PublicEjecucionesJudicialesAlicanteRouteImport
+      parentRoute: typeof PublicRoute
+    }
+    '/_public/ejecuciones-judiciales-benidorm': {
+      id: '/_public/ejecuciones-judiciales-benidorm'
+      path: '/ejecuciones-judiciales-benidorm'
+      fullPath: '/ejecuciones-judiciales-benidorm'
+      preLoaderRoute: typeof PublicEjecucionesJudicialesBenidormRouteImport
       parentRoute: typeof PublicRoute
     }
     '/_public/gestionar-ejecuciones-con-procurador': {
@@ -669,6 +722,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PublicSubastasJudicialesAlicanteRouteImport
       parentRoute: typeof PublicRoute
     }
+    '/_public/subastas-judiciales-benidorm': {
+      id: '/_public/subastas-judiciales-benidorm'
+      path: '/subastas-judiciales-benidorm'
+      fullPath: '/subastas-judiciales-benidorm'
+      preLoaderRoute: typeof PublicSubastasJudicialesBenidormRouteImport
+      parentRoute: typeof PublicRoute
+    }
     '/admin/': {
       id: '/admin/'
       path: '/'
@@ -753,7 +813,9 @@ interface PublicRouteChildren {
   PublicAvisoLegalRoute: typeof PublicAvisoLegalRoute
   PublicContactoRoute: typeof PublicContactoRoute
   PublicDesahuciosAlicanteRoute: typeof PublicDesahuciosAlicanteRoute
+  PublicDesahuciosBenidormRoute: typeof PublicDesahuciosBenidormRoute
   PublicEjecucionesJudicialesAlicanteRoute: typeof PublicEjecucionesJudicialesAlicanteRoute
+  PublicEjecucionesJudicialesBenidormRoute: typeof PublicEjecucionesJudicialesBenidormRoute
   PublicGestionarEjecucionesConProcuradorRoute: typeof PublicGestionarEjecucionesConProcuradorRoute
   PublicPoliticaCookiesRoute: typeof PublicPoliticaCookiesRoute
   PublicPoliticaPrivacidadRoute: typeof PublicPoliticaPrivacidadRoute
@@ -773,6 +835,7 @@ interface PublicRouteChildren {
   PublicServiciosRoute: typeof PublicServiciosRoute
   PublicSobreNosotrosRoute: typeof PublicSobreNosotrosRoute
   PublicSubastasJudicialesAlicanteRoute: typeof PublicSubastasJudicialesAlicanteRoute
+  PublicSubastasJudicialesBenidormRoute: typeof PublicSubastasJudicialesBenidormRoute
   PublicIndexRoute: typeof PublicIndexRoute
   PublicBlogSlugRoute: typeof PublicBlogSlugRoute
   PublicBlogIndexRoute: typeof PublicBlogIndexRoute
@@ -782,8 +845,11 @@ const PublicRouteChildren: PublicRouteChildren = {
   PublicAvisoLegalRoute: PublicAvisoLegalRoute,
   PublicContactoRoute: PublicContactoRoute,
   PublicDesahuciosAlicanteRoute: PublicDesahuciosAlicanteRoute,
+  PublicDesahuciosBenidormRoute: PublicDesahuciosBenidormRoute,
   PublicEjecucionesJudicialesAlicanteRoute:
     PublicEjecucionesJudicialesAlicanteRoute,
+  PublicEjecucionesJudicialesBenidormRoute:
+    PublicEjecucionesJudicialesBenidormRoute,
   PublicGestionarEjecucionesConProcuradorRoute:
     PublicGestionarEjecucionesConProcuradorRoute,
   PublicPoliticaCookiesRoute: PublicPoliticaCookiesRoute,
@@ -808,6 +874,7 @@ const PublicRouteChildren: PublicRouteChildren = {
   PublicServiciosRoute: PublicServiciosRoute,
   PublicSobreNosotrosRoute: PublicSobreNosotrosRoute,
   PublicSubastasJudicialesAlicanteRoute: PublicSubastasJudicialesAlicanteRoute,
+  PublicSubastasJudicialesBenidormRoute: PublicSubastasJudicialesBenidormRoute,
   PublicIndexRoute: PublicIndexRoute,
   PublicBlogSlugRoute: PublicBlogSlugRoute,
   PublicBlogIndexRoute: PublicBlogIndexRoute,

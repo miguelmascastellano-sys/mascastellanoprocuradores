@@ -15,6 +15,18 @@ export const publicMetadata: Record<string, { title: string; description: string
     "title": "Procurador Desahucios Alicante | Lanzamientos",
     "description": "Procurador para desahucios en Alicante: juicio verbal por impago, lanzamientos y recuperación de la posesión en los Juzgados de Benalúa. 644 206 106."
   },
+  "/desahucios-benidorm": {
+    "title": "Procurador Desahucios Benidorm | Más Castellano",
+    "description": "Procurador para desahucios en Benidorm: requerimiento, vista y lanzamiento ante el Tribunal de Instancia de Benidorm. Llame al 644 206 106."
+  },
+  "/ejecuciones-judiciales-benidorm": {
+    "title": "Ejecuciones Judiciales Benidorm | Procurador",
+    "description": "Procurador para ejecuciones judiciales en Benidorm: sentencias, títulos ejecutivos, embargos e hipotecarias ante el Tribunal de Instancia. 644 206 106."
+  },
+  "/subastas-judiciales-benidorm": {
+    "title": "Subastas Judiciales Benidorm | Procurador y BOE",
+    "description": "Procurador para subastas judiciales en Benidorm: Portal de Subastas del BOE, depósito del 5 %, pujas y adjudicación. Llame al 644 206 106."
+  },
   "/ejecuciones-judiciales-alicante": {
     "title": "Ejecuciones judiciales en Alicante | Procurador",
     "description": "Procurador para ejecuciones judiciales en Alicante: sentencias, embargos, hipotecarias y vía de apremio en el Tribunal de Instancia. ☎ 644 206 106."

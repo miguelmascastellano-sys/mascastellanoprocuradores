@@ -1,4 +1,5 @@
 import { useState } from "react";
+import RelatedPages from "@/components/RelatedPages";
 import { Helmet } from "@/lib/helmet";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -71,6 +72,7 @@ export interface LandingZonaProps {
   abogadosTexto: string;
   serviciosTitulo?: string;
   serviciosPriority?: string[]; // keys ordered first
+  relatedLinks?: { label: string; path: string }[];
   faqs: { q: string; a: string }[];
   queSaber?: string[]; // sección "Procuradores en [ciudad]: qué necesita saber"
   direccion: string;
@@ -105,6 +107,7 @@ const LandingZona = ({
   abogadosTexto,
   serviciosTitulo,
   serviciosPriority,
+  relatedLinks,
   faqs,
   queSaber,
   direccion,
@@ -368,6 +371,8 @@ const LandingZona = ({
           </div>
         </div>
       </section>
+
+      {relatedLinks && relatedLinks.length > 0 && <RelatedPages links={relatedLinks} />}
 
       {/* Por qué elegir Más Castellano */}
       <section className="py-20 md:py-28 bg-background border-t border-border">

@@ -9,6 +9,11 @@ const ProcuradorBenidorm = () => (
     h1="Procurador en Benidorm: ejecuciones, desahucios y subastas"
     heroSubtitulo="¿Tiene un desahucio, una ejecución o una subasta en Benidorm y necesita que alguien se persone ante el Tribunal de Instancia de Benidorm? Procurador en Benidorm para desahucios, ejecuciones hipotecarias, lanzamientos y subastas judiciales electrónicas del BOE: nos encargamos de la representación y le informamos de cada notificación. Llame al 644 206 106 o contacte por WhatsApp."
     serviciosTitulo="Procurador para desahucios y subastas judiciales en Benidorm"
+    relatedLinks={[
+      { label: "Desahucios en Benidorm", path: "/desahucios-benidorm" },
+      { label: "Ejecuciones judiciales en Benidorm", path: "/ejecuciones-judiciales-benidorm" },
+      { label: "Subastas judiciales en Benidorm", path: "/subastas-judiciales-benidorm" },
+    ]}
     serviciosPriority={["comunicacion", "subastas", "lanzamientos", "ejecuciones", "representacion", "lexnet"]}
     autoridadTexto="La elevada rotación de procedimientos en Benidorm —derivada de la actividad turística e inmobiliaria— exige una procura ágil y resolutiva. Se practican actos de comunicación, citaciones y emplazamientos con plenas garantías, y se atienden sin demora los señalamientos en las Secciones Civil y Penal del Tribunal de Instancia de Benidorm, así como las subastas judiciales electrónicas de inmuebles."
     abogadosTexto="Se asume la representación procesal de despachos nacionales e internacionales en asuntos de Benidorm: desahucios exprés, ejecuciones hipotecarias, subastas electrónicas del BOE y litigios civiles complejos vinculados al sector turístico, hostelero e inmobiliario de la Marina Baixa, con coordinación directa con el letrado director."
