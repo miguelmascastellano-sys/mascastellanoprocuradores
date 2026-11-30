@@ -3,11 +3,11 @@ import LandingZona from "@/components/LandingZona";
 const ProcuradorGandia = () => (
   <LandingZona
     ciudad="Gandía"
-    partidoJudicial="Partido Judicial de la Safor"
+    partidoJudicial="Partido Judicial de Gandía"
     zonaCorta="la Safor"
-    juzgadosLabel="los Juzgados de Gandía"
+    juzgadosLabel="el Tribunal de Instancia de Gandía"
     h1="Procurador en Gandía: ejecuciones, embargos y subastas"
-    heroSubtitulo="Procurador en Gandía especializado en ejecuciones judiciales, embargos, lanzamientos y subastas judiciales electrónicas del BOE. Tramitación ágil de expedientes ante los Juzgados de Gandía y coordinación con el Registro de la Propiedad de la Safor. Llame al 644 206 106 o contacte por WhatsApp."
+    heroSubtitulo="Procurador en Gandía especializado en ejecuciones judiciales, embargos, lanzamientos y subastas judiciales electrónicas del BOE. Tramitación ágil de expedientes ante el Tribunal de Instancia de Gandía y coordinación con el Registro de la Propiedad de la Safor. Llame al 644 206 106 o contacte por WhatsApp."
     serviciosTitulo="Servicios de procurador en Gandía y comarca de la Safor"
     serviciosPriority={["ejecuciones", "lanzamientos", "subastas", "representacion", "lexnet", "plazos"]}
     autoridadTexto="Conocimiento detallado de la dinámica de los Juzgados de Gandía y de los criterios de tramitación de la oficina judicial de la Safor. Esa experiencia se traduce en un impulso eficiente del procedimiento ejecutivo: requerimientos de pago, diligencias de embargo, averiguaciones patrimoniales y subastas judiciales se gestionan con la máxima agilidad."

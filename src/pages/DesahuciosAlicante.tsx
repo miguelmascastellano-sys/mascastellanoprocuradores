@@ -4,14 +4,14 @@ const DesahuciosAlicante = () => (
   <ServicioLanding
     badge="Desahucios en Alicante"
     h1="Procurador para Desahucios en Alicante | Lanzamientos y Recuperación de la Posesión"
-    heroSubtitulo="Procurador especializado en desahucios por impago de renta, expiración del contrato y precario en los Juzgados de Primera Instancia de Alicante. Tramitación rápida del juicio verbal de desahucio, señalamiento del lanzamiento y asistencia en la diligencia de entrega de la posesión. Llame al 644 206 106."
+    heroSubtitulo="Procurador especializado en desahucios por impago de renta, expiración del contrato y precario en el Tribunal de Instancia de Alicante. Tramitación rápida del juicio verbal de desahucio, señalamiento del lanzamiento y asistencia en la diligencia de entrega de la posesión. Llame al 644 206 106."
     intro="Recuperar la vivienda o el local arrendado en Alicante exige un procurador que actúa directamente en la Ciudad de la Justicia de Benalúa, control riguroso de los plazos del juicio verbal de desahucio y coordinación constante con el letrado director. Más Castellano Procuradores impulsa la demanda, vigila los señalamientos del lanzamiento y acompaña al propietario hasta la efectiva recuperación de la posesión."
     sections={[
       {
         h2: "Tipos de desahucio que tramitamos en Alicante",
         paragraphs: [
           "El juicio verbal de desahucio es el cauce procesal habitual para recuperar un inmueble arrendado cuando el inquilino incumple sus obligaciones. La elección de la modalidad concreta condiciona los plazos, las posibilidades de enervación y la fecha del lanzamiento, por lo que un asesoramiento procesal preciso desde el primer momento es decisivo.",
-          "El despacho asume la procura en todas las modalidades de desahucio competencia de los Juzgados de Primera Instancia de Alicante:",
+          "El despacho asume la procura en todas las modalidades de desahucio competencia de la Sección Civil del Tribunal de Instancia de Alicante:",
         ],
         bullets: [
           "Desahucio por falta de pago de la renta y de las cantidades asimiladas (LAU, art. 27.2), con acumulación de la reclamación de las rentas vencidas.",
@@ -24,7 +24,7 @@ const DesahuciosAlicante = () => (
       {
         h2: "Cómo se tramita un desahucio en los Juzgados de Alicante",
         paragraphs: [
-          "Una vez presentada la demanda en el Decanato de los Juzgados de Alicante, el Juzgado de Primera Instancia que resulte competente dicta decreto de admisión y requiere de pago al arrendatario, otorgándole un plazo de diez días para pagar, enervar la acción —si procede—, oponerse o desalojar voluntariamente la vivienda.",
+          "Una vez presentada y repartida la demanda, el órgano de la Sección Civil del Tribunal de Instancia de Alicante que resulte competente dicta decreto de admisión y requiere de pago al arrendatario, otorgándole un plazo de diez días para pagar, enervar la acción —si procede—, oponerse o desalojar voluntariamente la vivienda.",
           "En esa misma resolución se fija ya, con carácter subsidiario, la fecha del juicio verbal y la del lanzamiento. Por ello el control de plazos es crítico: una sola notificación LexNET ignorada puede suponer la pérdida de un señalamiento que tarda meses en obtenerse.",
           "Como procurador acreditado en la sede judicial de Benalúa, descargo las notificaciones cada jornada, traslado de inmediato al letrado director cualquier resolución y verifico que los señalamientos del lanzamiento se mantengan o se adelanten cuando el procedimiento lo permita.",
         ],
@@ -38,7 +38,7 @@ const DesahuciosAlicante = () => (
         ],
       },
       {
-        h2: "Plazos reales en los Juzgados de Primera Instancia de Alicante",
+        h2: "Plazos reales en el Tribunal de Instancia de Alicante",
         paragraphs: [
           "Los plazos de un desahucio en Alicante dependen del Juzgado concreto, la modalidad procesal y la conducta del demandado. La media habitual oscila entre cuatro y nueve meses desde la presentación de la demanda hasta el lanzamiento efectivo cuando no hay oposición y la notificación al inquilino es ágil.",
           "Cuando existe oposición, la celebración del juicio verbal añade típicamente entre dos y cuatro meses adicionales. Una procura diligente acorta significativamente estos tiempos: presentación inmediata de escritos, evitar suspensiones por incidencias notificadoras y solicitar el adelantamiento de señalamientos cuando hay huecos en agenda judicial.",
@@ -86,7 +86,7 @@ const DesahuciosAlicante = () => (
     seoDescription="Procurador para desahucios en Alicante: juicio verbal por impago, lanzamientos y recuperación de la posesión en los Juzgados de Benalúa. 644 206 106."
     canonical="https://mascastellanoprocuradores.com/desahucios-alicante"
     schemaName="Procurador para Desahucios en Alicante — Más Castellano"
-    schemaDescription="Servicio de procura para juicios verbales de desahucio, lanzamientos y recuperación de la posesión en los Juzgados de Primera Instancia de Alicante."
+    schemaDescription="Servicio de procura para juicios verbales de desahucio, lanzamientos y recuperación de la posesión en el Tribunal de Instancia de Alicante."
   />
 );
 

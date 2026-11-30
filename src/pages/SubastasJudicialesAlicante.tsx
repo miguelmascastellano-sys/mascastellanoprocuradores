@@ -17,7 +17,7 @@ const SubastasJudicialesAlicante = () => (
       {
         h2: "Subastas de bienes inmuebles en los Juzgados de Alicante",
         paragraphs: [
-          "Las subastas de bienes inmuebles —viviendas, locales, naves, suelos urbanos y rústicos— son las más frecuentes en los Juzgados de Primera Instancia y Mercantiles de Alicante, normalmente como fase ejecutiva de procedimientos hipotecarios, ejecuciones de títulos no judiciales y ejecuciones derivadas de sentencias civiles o mercantiles.",
+          "Las subastas de bienes inmuebles —viviendas, locales, naves, suelos urbanos y rústicos— son las más frecuentes en la Sección Civil y la Sección de lo Mercantil del Tribunal de Instancia de Alicante, normalmente como fase ejecutiva de procedimientos hipotecarios, ejecuciones de títulos no judiciales y ejecuciones derivadas de sentencias civiles o mercantiles.",
           "Como procurador, impulso todas las actuaciones necesarias para llegar a subasta y obtener un resultado satisfactorio para el acreedor:",
         ],
         bullets: [

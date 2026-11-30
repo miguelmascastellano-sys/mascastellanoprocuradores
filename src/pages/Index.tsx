@@ -146,7 +146,7 @@ const Index = () => {
                 Procurador de los tribunales en Dénia, Alicante y Benidorm
               </h1>
               <p className="text-base md:text-lg text-white/60 mb-12 leading-relaxed max-w-[680px] mx-auto font-light">
-                Representación procesal, escritos y control de plazos para abogados, despachos y empresas. Un interlocutor para seguir cada expediente con claridad.
+                ¿Su cliente tiene el juicio en Alicante, Benidorm o Dénia y usted no puede desplazarse? Nos personamos en el juzgado, controlamos cada plazo y le avisamos de cada notificación.
                 <br /><br />
                 Actuación directa en Dénia, Alicante y Benidorm, con red nacional de colaboradores para otras actuaciones judiciales.
               </p>
@@ -241,7 +241,7 @@ const Index = () => {
                   Actuamos en todos los juzgados de España
                 </h3>
                 <p className="text-white/60 font-light leading-relaxed mb-8">
-                  Unificamos su facturación y criterios procesales. Un solo interlocutor para todos sus expedientes en cualquier partido judicial del territorio nacional.
+                  ¿Un procurador distinto en cada partido judicial y una factura distinta cada vez? Con un solo interlocutor, todos sus expedientes y su facturación en un mismo sitio, en cualquier partido judicial del territorio nacional.
                 </p>
                 <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-gold group-hover:translate-x-1 transition-transform">
                   Ver servicio nacional

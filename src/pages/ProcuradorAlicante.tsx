@@ -23,7 +23,7 @@ const ProcuradorAlicante = () => (
       },
       {
         q: "¿Trabajan en todos los juzgados de Alicante capital?",
-        a: "Sí. Asumimos representación procesal ante los Juzgados de Primera Instancia, Instrucción, Mercantil, Social y Contencioso-Administrativo ubicados en la Ciudad de la Justicia de Benalúa, así como ante la Audiencia Provincial de Alicante.",
+        a: "Sí. Asumimos representación procesal ante el Tribunal de Instancia de Alicante (Sección Civil, Sección de Instrucción y Sección de lo Mercantil) y ante los órganos de lo Social y de lo Contencioso-Administrativo, en la Ciudad de la Justicia de Benalúa, así como ante la Audiencia Provincial de Alicante.",
       },
       {
         q: "¿Cuánto tardan en trasladar una notificación recibida por LexNET?",
