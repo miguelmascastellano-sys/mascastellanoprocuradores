@@ -35,6 +35,7 @@ import { Route as PublicProcuradorLeySegundaOportunidadRouteImport } from './rou
 import { Route as PublicProcuradorNacionalRouteImport } from './routes/_public/procurador-nacional'
 import { Route as PublicProcuradorNacionalEspanaRouteImport } from './routes/_public/procurador-nacional-espana'
 import { Route as PublicProcuradorProvinciaAlicanteRouteImport } from './routes/_public/procurador-provincia-alicante'
+import { Route as PublicRepresentacionYAcompanamientoEnNotariasRouteImport } from './routes/_public/representacion-y-acompanamiento-en-notarias'
 import { Route as PublicServiciosRouteImport } from './routes/_public/servicios'
 import { Route as PublicSobreNosotrosRouteImport } from './routes/_public/sobre-nosotros'
 import { Route as PublicSubastasJudicialesAlicanteRouteImport } from './routes/_public/subastas-judiciales-alicante'
@@ -197,6 +198,12 @@ const PublicProcuradorProvinciaAlicanteRoute =
     path: '/procurador-provincia-alicante',
     getParentRoute: () => PublicRoute,
   } as any)
+const PublicRepresentacionYAcompanamientoEnNotariasRoute =
+  PublicRepresentacionYAcompanamientoEnNotariasRouteImport.update({
+    id: '/representacion-y-acompanamiento-en-notarias',
+    path: '/representacion-y-acompanamiento-en-notarias',
+    getParentRoute: () => PublicRoute,
+  } as any)
 const PublicServiciosRoute = PublicServiciosRouteImport.update({
   id: '/servicios',
   path: '/servicios',
@@ -301,6 +308,7 @@ export interface FileRoutesByFullPath {
   '/procurador-nacional': typeof PublicProcuradorNacionalRoute
   '/procurador-nacional-espana': typeof PublicProcuradorNacionalEspanaRoute
   '/procurador-provincia-alicante': typeof PublicProcuradorProvinciaAlicanteRoute
+  '/representacion-y-acompanamiento-en-notarias': typeof PublicRepresentacionYAcompanamientoEnNotariasRoute
   '/servicios': typeof PublicServiciosRoute
   '/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
@@ -341,6 +349,7 @@ export interface FileRoutesByTo {
   '/procurador-nacional': typeof PublicProcuradorNacionalRoute
   '/procurador-nacional-espana': typeof PublicProcuradorNacionalEspanaRoute
   '/procurador-provincia-alicante': typeof PublicProcuradorProvinciaAlicanteRoute
+  '/representacion-y-acompanamiento-en-notarias': typeof PublicRepresentacionYAcompanamientoEnNotariasRoute
   '/servicios': typeof PublicServiciosRoute
   '/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
@@ -385,6 +394,7 @@ export interface FileRoutesById {
   '/_public/procurador-nacional': typeof PublicProcuradorNacionalRoute
   '/_public/procurador-nacional-espana': typeof PublicProcuradorNacionalEspanaRoute
   '/_public/procurador-provincia-alicante': typeof PublicProcuradorProvinciaAlicanteRoute
+  '/_public/representacion-y-acompanamiento-en-notarias': typeof PublicRepresentacionYAcompanamientoEnNotariasRoute
   '/_public/servicios': typeof PublicServiciosRoute
   '/_public/sobre-nosotros': typeof PublicSobreNosotrosRoute
   '/_public/subastas-judiciales-alicante': typeof PublicSubastasJudicialesAlicanteRoute
@@ -430,6 +440,7 @@ export interface FileRouteTypes {
     | '/procurador-nacional'
     | '/procurador-nacional-espana'
     | '/procurador-provincia-alicante'
+    | '/representacion-y-acompanamiento-en-notarias'
     | '/servicios'
     | '/sobre-nosotros'
     | '/subastas-judiciales-alicante'
@@ -470,6 +481,7 @@ export interface FileRouteTypes {
     | '/procurador-nacional'
     | '/procurador-nacional-espana'
     | '/procurador-provincia-alicante'
+    | '/representacion-y-acompanamiento-en-notarias'
     | '/servicios'
     | '/sobre-nosotros'
     | '/subastas-judiciales-alicante'
@@ -513,6 +525,7 @@ export interface FileRouteTypes {
     | '/_public/procurador-nacional'
     | '/_public/procurador-nacional-espana'
     | '/_public/procurador-provincia-alicante'
+    | '/_public/representacion-y-acompanamiento-en-notarias'
     | '/_public/servicios'
     | '/_public/sobre-nosotros'
     | '/_public/subastas-judiciales-alicante'
@@ -721,6 +734,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PublicProcuradorProvinciaAlicanteRouteImport
       parentRoute: typeof PublicRoute
     }
+    '/_public/representacion-y-acompanamiento-en-notarias': {
+      id: '/_public/representacion-y-acompanamiento-en-notarias'
+      path: '/representacion-y-acompanamiento-en-notarias'
+      fullPath: '/representacion-y-acompanamiento-en-notarias'
+      preLoaderRoute: typeof PublicRepresentacionYAcompanamientoEnNotariasRouteImport
+      parentRoute: typeof PublicRoute
+    }
     '/_public/servicios': {
       id: '/_public/servicios'
       path: '/servicios'
@@ -853,6 +873,7 @@ interface PublicRouteChildren {
   PublicProcuradorNacionalRoute: typeof PublicProcuradorNacionalRoute
   PublicProcuradorNacionalEspanaRoute: typeof PublicProcuradorNacionalEspanaRoute
   PublicProcuradorProvinciaAlicanteRoute: typeof PublicProcuradorProvinciaAlicanteRoute
+  PublicRepresentacionYAcompanamientoEnNotariasRoute: typeof PublicRepresentacionYAcompanamientoEnNotariasRoute
   PublicServiciosRoute: typeof PublicServiciosRoute
   PublicSobreNosotrosRoute: typeof PublicSobreNosotrosRoute
   PublicSubastasJudicialesAlicanteRoute: typeof PublicSubastasJudicialesAlicanteRoute
@@ -893,6 +914,8 @@ const PublicRouteChildren: PublicRouteChildren = {
   PublicProcuradorNacionalEspanaRoute: PublicProcuradorNacionalEspanaRoute,
   PublicProcuradorProvinciaAlicanteRoute:
     PublicProcuradorProvinciaAlicanteRoute,
+  PublicRepresentacionYAcompanamientoEnNotariasRoute:
+    PublicRepresentacionYAcompanamientoEnNotariasRoute,
   PublicServiciosRoute: PublicServiciosRoute,
   PublicSobreNosotrosRoute: PublicSobreNosotrosRoute,
   PublicSubastasJudicialesAlicanteRoute: PublicSubastasJudicialesAlicanteRoute,

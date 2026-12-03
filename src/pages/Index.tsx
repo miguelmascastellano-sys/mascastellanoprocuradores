@@ -88,7 +88,7 @@ const Index = () => {
     <>
       <SeoHead
         title="Procurador de los Tribunales | Alicante, Benidorm y Dénia"
-        description="Usted lleva el caso, nosotros el juzgado. Procurador de los Tribunales para abogados y despachos en Alicante, Benidorm, Dénia y toda España. ☎ 644 206 106."
+        description="Usted lleva el caso, nosotros el juzgado. Procurador de los Tribunales para abogados y despachos en la Comunidad Valenciana y toda España. ☎ 644 206 106."
         canonical="https://mascastellanoprocuradores.com/"
       />
       <Helmet>
@@ -132,7 +132,7 @@ const Index = () => {
                 Procurador de los Tribunales para abogados y despachos
               </h1>
               <p className="text-base md:text-lg text-white/70 mb-12 leading-relaxed max-w-[640px] mx-auto font-light">
-                Usted lleva el caso; nosotros, el juzgado. Plazos y notificaciones bajo control, con presencia diaria en Alicante, Benidorm y Dénia y cobertura en toda España.
+                Usted lleva el caso; nosotros, el juzgado. Plazos y notificaciones bajo control, con sede en Dénia, presencia diaria en Alicante y Benidorm, actuación en toda la Comunidad Valenciana y cobertura nacional.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="text-sm font-semibold tracking-wide uppercase px-10 h-13 bg-gold text-foreground hover:bg-gold/90 rounded-none">
@@ -171,7 +171,7 @@ const Index = () => {
               {
                 icon: Network,
                 title: "Un solo procurador para toda España",
-                desc: "Actuación directa en Alicante, Benidorm, Dénia y Gandía, y red de colaboradores en el resto de partidos judiciales. Un interlocutor y una factura.",
+                desc: "Sede en Dénia y actuación directa en Alicante, Benidorm, Dénia y Gandía. En el resto de la Comunidad Valenciana y de España, a través de una red de colaboradores. Un interlocutor y una factura.",
                 path: "/procurador-nacional-espana",
               },
               {

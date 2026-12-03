@@ -68,6 +68,7 @@ const PoderParaPleitosProcurador = () => (
     related={[
       { label: "Servicios de procurador", path: "/servicios" },
       { label: "Procurador en Alicante", path: "/procurador-alicante" },
+      { label: "Representación en notarías", path: "/representacion-y-acompanamiento-en-notarias" },
       { label: "Procurador nacional", path: "/procurador-nacional-espana" }
     ]}
   />

@@ -31,6 +31,10 @@ export const publicMetadata: Record<string, { title: string; description: string
     "title": "Poder para pleitos a procurador | Notaría y apud acta",
     "description": "Cómo dar poder para pleitos a su procurador: escritura notarial o apud acta, cuándo presentarlo y qué necesita. Llame al 644 206 106."
   },
+  "/representacion-y-acompanamiento-en-notarias": {
+    "title": "Representación y acompañamiento en notarías | Procurador",
+    "description": "¿Un procurador puede representarle o acompañarle en una notaría? Qué es posible, qué no y qué sí hacemos: poder para pleitos y actas notariales."
+  },
   "/ejecuciones-judiciales-alicante": {
     "title": "Ejecuciones judiciales en Alicante | Procurador",
     "description": "Procurador para ejecuciones judiciales en Alicante: sentencias, embargos, hipotecarias y vía de apremio en el Tribunal de Instancia. ☎ 644 206 106."
@@ -41,7 +45,7 @@ export const publicMetadata: Record<string, { title: string; description: string
   },
   "/": {
     "title": "Procurador de los Tribunales | Alicante, Benidorm y Dénia",
-    "description": "Usted lleva el caso, nosotros el juzgado. Procurador de los Tribunales para abogados y despachos en Alicante, Benidorm, Dénia y toda España. ☎ 644 206 106."
+    "description": "Usted lleva el caso, nosotros el juzgado. Procurador de los Tribunales para abogados y despachos en la Comunidad Valenciana y toda España. ☎ 644 206 106."
   },
   "/politica-cookies": {
     "title": "Política de Cookies | Mas Castellano Procurador",
