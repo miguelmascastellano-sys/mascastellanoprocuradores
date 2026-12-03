@@ -19,6 +19,7 @@ import { Route as PublicDesahuciosBenidormRouteImport } from './routes/_public/d
 import { Route as PublicEjecucionesJudicialesAlicanteRouteImport } from './routes/_public/ejecuciones-judiciales-alicante'
 import { Route as PublicEjecucionesJudicialesBenidormRouteImport } from './routes/_public/ejecuciones-judiciales-benidorm'
 import { Route as PublicGestionarEjecucionesConProcuradorRouteImport } from './routes/_public/gestionar-ejecuciones-con-procurador'
+import { Route as PublicPoderParaPleitosProcuradorRouteImport } from './routes/_public/poder-para-pleitos-procurador'
 import { Route as PublicPoliticaCookiesRouteImport } from './routes/_public/politica-cookies'
 import { Route as PublicPoliticaPrivacidadRouteImport } from './routes/_public/politica-privacidad'
 import { Route as PublicPrecioProcuradorAlicanteRouteImport } from './routes/_public/precio-procurador-alicante'
@@ -102,6 +103,12 @@ const PublicGestionarEjecucionesConProcuradorRoute =
   PublicGestionarEjecucionesConProcuradorRouteImport.update({
     id: '/gestionar-ejecuciones-con-procurador',
     path: '/gestionar-ejecuciones-con-procurador',
+    getParentRoute: () => PublicRoute,
+  } as any)
+const PublicPoderParaPleitosProcuradorRoute =
+  PublicPoderParaPleitosProcuradorRouteImport.update({
+    id: '/poder-para-pleitos-procurador',
+    path: '/poder-para-pleitos-procurador',
     getParentRoute: () => PublicRoute,
   } as any)
 const PublicPoliticaCookiesRoute = PublicPoliticaCookiesRouteImport.update({
@@ -278,6 +285,7 @@ export interface FileRoutesByFullPath {
   '/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
   '/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
+  '/poder-para-pleitos-procurador': typeof PublicPoderParaPleitosProcuradorRoute
   '/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
   '/precio-procurador-alicante': typeof PublicPrecioProcuradorAlicanteRoute
@@ -317,6 +325,7 @@ export interface FileRoutesByTo {
   '/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
   '/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
+  '/poder-para-pleitos-procurador': typeof PublicPoderParaPleitosProcuradorRoute
   '/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
   '/precio-procurador-alicante': typeof PublicPrecioProcuradorAlicanteRoute
@@ -360,6 +369,7 @@ export interface FileRoutesById {
   '/_public/ejecuciones-judiciales-alicante': typeof PublicEjecucionesJudicialesAlicanteRoute
   '/_public/ejecuciones-judiciales-benidorm': typeof PublicEjecucionesJudicialesBenidormRoute
   '/_public/gestionar-ejecuciones-con-procurador': typeof PublicGestionarEjecucionesConProcuradorRoute
+  '/_public/poder-para-pleitos-procurador': typeof PublicPoderParaPleitosProcuradorRoute
   '/_public/politica-cookies': typeof PublicPoliticaCookiesRoute
   '/_public/politica-privacidad': typeof PublicPoliticaPrivacidadRoute
   '/_public/precio-procurador-alicante': typeof PublicPrecioProcuradorAlicanteRoute
@@ -404,6 +414,7 @@ export interface FileRouteTypes {
     | '/ejecuciones-judiciales-alicante'
     | '/ejecuciones-judiciales-benidorm'
     | '/gestionar-ejecuciones-con-procurador'
+    | '/poder-para-pleitos-procurador'
     | '/politica-cookies'
     | '/politica-privacidad'
     | '/precio-procurador-alicante'
@@ -443,6 +454,7 @@ export interface FileRouteTypes {
     | '/ejecuciones-judiciales-alicante'
     | '/ejecuciones-judiciales-benidorm'
     | '/gestionar-ejecuciones-con-procurador'
+    | '/poder-para-pleitos-procurador'
     | '/politica-cookies'
     | '/politica-privacidad'
     | '/precio-procurador-alicante'
@@ -485,6 +497,7 @@ export interface FileRouteTypes {
     | '/_public/ejecuciones-judiciales-alicante'
     | '/_public/ejecuciones-judiciales-benidorm'
     | '/_public/gestionar-ejecuciones-con-procurador'
+    | '/_public/poder-para-pleitos-procurador'
     | '/_public/politica-cookies'
     | '/_public/politica-privacidad'
     | '/_public/precio-procurador-alicante'
@@ -594,6 +607,13 @@ declare module '@tanstack/react-router' {
       path: '/gestionar-ejecuciones-con-procurador'
       fullPath: '/gestionar-ejecuciones-con-procurador'
       preLoaderRoute: typeof PublicGestionarEjecucionesConProcuradorRouteImport
+      parentRoute: typeof PublicRoute
+    }
+    '/_public/poder-para-pleitos-procurador': {
+      id: '/_public/poder-para-pleitos-procurador'
+      path: '/poder-para-pleitos-procurador'
+      fullPath: '/poder-para-pleitos-procurador'
+      preLoaderRoute: typeof PublicPoderParaPleitosProcuradorRouteImport
       parentRoute: typeof PublicRoute
     }
     '/_public/politica-cookies': {
@@ -817,6 +837,7 @@ interface PublicRouteChildren {
   PublicEjecucionesJudicialesAlicanteRoute: typeof PublicEjecucionesJudicialesAlicanteRoute
   PublicEjecucionesJudicialesBenidormRoute: typeof PublicEjecucionesJudicialesBenidormRoute
   PublicGestionarEjecucionesConProcuradorRoute: typeof PublicGestionarEjecucionesConProcuradorRoute
+  PublicPoderParaPleitosProcuradorRoute: typeof PublicPoderParaPleitosProcuradorRoute
   PublicPoliticaCookiesRoute: typeof PublicPoliticaCookiesRoute
   PublicPoliticaPrivacidadRoute: typeof PublicPoliticaPrivacidadRoute
   PublicPrecioProcuradorAlicanteRoute: typeof PublicPrecioProcuradorAlicanteRoute
@@ -852,6 +873,7 @@ const PublicRouteChildren: PublicRouteChildren = {
     PublicEjecucionesJudicialesBenidormRoute,
   PublicGestionarEjecucionesConProcuradorRoute:
     PublicGestionarEjecucionesConProcuradorRoute,
+  PublicPoderParaPleitosProcuradorRoute: PublicPoderParaPleitosProcuradorRoute,
   PublicPoliticaCookiesRoute: PublicPoliticaCookiesRoute,
   PublicPoliticaPrivacidadRoute: PublicPoliticaPrivacidadRoute,
   PublicPrecioProcuradorAlicanteRoute: PublicPrecioProcuradorAlicanteRoute,

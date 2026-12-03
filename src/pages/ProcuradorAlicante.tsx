@@ -7,7 +7,7 @@ const ProcuradorAlicante = () => (
     zonaCorta="Alicante capital"
     juzgadosLabel="los Juzgados de Benalúa y Audiencia Provincial de Alicante"
     h1="Procurador en Alicante: desahucios, ejecuciones y subastas"
-    heroSubtitulo="Procurador en Alicante especializado en desahucios, ejecuciones judiciales y subastas judiciales electrónicas. Presencia diaria en los Juzgados de Benalúa y en la Audiencia Provincial de Alicante, con gestión inmediata de notificaciones LexNET. Llame al 644 206 106 o escriba por WhatsApp para una consulta sin compromiso."
+    heroSubtitulo="Procurador en Alicante (Alacant) especializado en desahucios, ejecuciones judiciales y subastas judiciales electrónicas. Presencia diaria en los Juzgados de Benalúa y en la Audiencia Provincial de Alicante, con gestión inmediata de notificaciones LexNET. Llame al 644 206 106 o escriba por WhatsApp para una consulta sin compromiso."
     serviciosTitulo="Servicios de procurador en Alicante capital"
     serviciosPriority={["lexnet", "comunicacion", "representacion", "plazos", "ejecuciones", "lanzamientos"]}
     autoridadTexto="El despacho actúa diariamente en la Ciudad de la Justicia de Benalúa y en la Audiencia Provincial de Alicante. Esta presencia continua permite el traslado inmediato de notificaciones vía LexNET, gestiones presenciales en el mismo día y tramitación ágil de exhortos, mandamientos y subastas judiciales en los registros de la capital."

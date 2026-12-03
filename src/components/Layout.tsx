@@ -14,6 +14,7 @@ const Layout = () => {
         <Outlet />
       </main>
       <Footer />
+      <div aria-hidden="true" className="h-20 bg-foreground md:hidden" />
       <WhatsAppButton />
       <MobileCallButton />
     </div>

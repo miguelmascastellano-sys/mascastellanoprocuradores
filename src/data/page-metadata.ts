@@ -27,6 +27,10 @@ export const publicMetadata: Record<string, { title: string; description: string
     "title": "Subastas Judiciales Benidorm | Procurador y BOE",
     "description": "Procurador para subastas judiciales en Benidorm: Portal de Subastas del BOE, depósito del 5 %, pujas y adjudicación. Llame al 644 206 106."
   },
+  "/poder-para-pleitos-procurador": {
+    "title": "Poder para pleitos a procurador | Notaría y apud acta",
+    "description": "Cómo dar poder para pleitos a su procurador: escritura notarial o apud acta, cuándo presentarlo y qué necesita. Llame al 644 206 106."
+  },
   "/ejecuciones-judiciales-alicante": {
     "title": "Ejecuciones judiciales en Alicante | Procurador",
     "description": "Procurador para ejecuciones judiciales en Alicante: sentencias, embargos, hipotecarias y vía de apremio en el Tribunal de Instancia. ☎ 644 206 106."
@@ -36,8 +40,8 @@ export const publicMetadata: Record<string, { title: string; description: string
     "description": "Cómo gestionar ejecuciones judiciales con procurador: fases, estados semanales, control de plazos en LexNET y carteras en bloque. ☎ 644 206 106."
   },
   "/": {
-    "title": "Procuradores en Dénia, Alicante y Benidorm | Más Castellano",
-    "description": "Procuradores en Dénia, Alicante y Benidorm: Miguel Mas Castellano, procurador de los tribunales. Ejecuciones, embargos y escritos. ☎ 644 206 106."
+    "title": "Procurador de los Tribunales | Alicante, Benidorm y Dénia",
+    "description": "Usted lleva el caso, nosotros el juzgado. Procurador de los Tribunales para abogados y despachos en Alicante, Benidorm, Dénia y toda España. ☎ 644 206 106."
   },
   "/politica-cookies": {
     "title": "Política de Cookies | Mas Castellano Procurador",

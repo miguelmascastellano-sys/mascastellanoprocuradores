@@ -1,7 +1,41 @@
-import { Scale, FileText, Building, BookOpen, RefreshCw, Clock, MapPin } from "lucide-react";
+import { Scale, FileText, Building, BookOpen, RefreshCw, Clock, MapPin, ArrowRight, ShieldCheck, Bell } from "lucide-react";
+import { Link } from "@/lib/router-compat";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import ScrollReveal from "@/components/ScrollReveal";
 import SeoHead from "@/components/SeoHead";
+
+const zones = [
+              {
+                ciudad: "Alicante",
+                path: "/procurador-alicante",
+                partido: "Partido Judicial de Alicante",
+                desc: "Representación procesal en los Juzgados de Alicante capital. Civil, mercantil, penal y contencioso-administrativo, con presentación telemática y diligenciamiento presencial diario.",
+              },
+              {
+                ciudad: "Benidorm",
+                path: "/procurador-benidorm",
+                partido: "Partido Judicial de Benidorm",
+                desc: "Tramitación ágil ante el Tribunal de Instancia de Benidorm, con experiencia en procedimientos vinculados al sector turístico, arrendamientos urbanos y ejecuciones hipotecarias en la Marina Baixa.",
+              },
+              {
+                ciudad: "Dénia",
+                path: "/procurador-denia",
+                partido: "Partido Judicial de Dénia",
+                desc: "Procura especializada en el Tribunal de Instancia de Dénia. Gestión de asuntos civiles, sucesorios y de familia en la comarca de la Marina Alta, con coordinación directa con el letrado director.",
+              },
+              {
+                ciudad: "Gandía",
+                path: "/procurador-gandia",
+                partido: "Partido Judicial de Gandía",
+                desc: "Impulso de ejecuciones, embargos, lanzamientos y subastas judiciales electrónicas ante el Tribunal de Instancia de Gandía, con coordinación directa con el Registro de la Propiedad.",
+              }
+];
+
+const compromisos = [
+  { icon: ShieldCheck, title: "Seguimiento continuo de plazos", desc: "Vigilancia continua de vencimientos procesales para evitar cualquier preclusión." },
+              { icon: FileText, title: "Gestión Integral LexNet", desc: "Presentación telemática y trazabilidad inmediata de cada notificación recibida." },
+              { icon: Bell, title: "Reporte de Estado Inmediato", desc: "Traslado en el día al letrado de toda resolución y vicisitud procesal relevante." },
+];
 
 const services = [
   {
@@ -123,6 +157,66 @@ const Servicios = () => {
       </section>
 
       {/* CTA */}
+      {/* Cobertura territorial (movido desde la portada) */}
+      <section className="py-20 bg-background border-t border-border">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <ScrollReveal>
+            <div className="text-center mb-12 max-w-2xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground">Cobertura territorial</h2>
+              <div className="w-12 h-px bg-gold mx-auto mt-6" />
+              <p className="text-muted-foreground font-light leading-relaxed mt-6">
+                Actuamos en todos los partidos judiciales de España: de forma directa y diaria en Alicante, Benidorm, Dénia y Gandía, y con una red de colaboradores en el resto. Un único interlocutor y una factura unificada para sus expedientes.
+              </p>
+              <Link to="/procurador-nacional-espana" className="mt-6 inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-gold hover:underline">
+                <ArrowRight className="h-3.5 w-3.5" />
+                Ver procura nacional
+              </Link>
+            </div>
+          </ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-border">
+            {zones.map((z, i) => (
+              <ScrollReveal key={z.ciudad} delay={i * 0.06}>
+                <Link to={z.path} className="group block h-full bg-background hover:bg-muted/50 transition-colors p-10">
+                  <div className="flex items-center gap-3 mb-4">
+                    <MapPin className="h-5 w-5 text-gold" strokeWidth={1.5} />
+                    <span className="text-[11px] font-sans font-semibold tracking-[0.35em] uppercase text-muted-foreground">{z.partido}</span>
+                  </div>
+                  <h3 className="font-serif text-2xl font-bold text-foreground mb-3 leading-tight">Procurador en {z.ciudad}</h3>
+                  <p className="text-sm leading-relaxed font-light text-muted-foreground mb-6">{z.desc}</p>
+                  <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-foreground group-hover:text-gold transition-colors">
+                    Ver página de {z.ciudad}
+                    <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
+                  </span>
+                </Link>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Compromiso (movido desde la portada) */}
+      <section className="py-20 bg-muted/30 border-t border-border">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <ScrollReveal>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground">Compromiso en cada expediente</h2>
+              <div className="w-12 h-px bg-gold mx-auto mt-6" />
+            </div>
+          </ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-border">
+            {compromisos.map((b, i) => (
+              <ScrollReveal key={b.title} delay={i * 0.07}>
+                <div className="bg-background p-10 h-full text-center">
+                  <b.icon className="h-9 w-9 text-gold mx-auto mb-6" strokeWidth={1.5} />
+                  <h3 className="font-serif text-lg font-semibold mb-3 text-foreground">{b.title}</h3>
+                  <p className="text-sm leading-relaxed font-light text-muted-foreground">{b.desc}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-secondary">
         <ScrollReveal>
           <div className="container mx-auto px-4 text-center">

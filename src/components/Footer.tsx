@@ -55,6 +55,7 @@ const Footer = () => {
                 { label: "Procurador Ejecuciones Judiciales", path: "/procurador-ejecuciones-judiciales" },
                 { label: "Procurador Derecho Bancario", path: "/procurador-derecho-bancario" },
                 { label: "Ley de Segunda Oportunidad", path: "/procurador-ley-segunda-oportunidad" },
+                { label: "Poder para pleitos al procurador", path: "/poder-para-pleitos-procurador" },
                 { label: "Procurador en Benidorm", path: "/procurador-benidorm" },
                 { label: "Desahucios en Benidorm", path: "/desahucios-benidorm" },
                 { label: "Ejecuciones Judiciales Benidorm", path: "/ejecuciones-judiciales-benidorm" },
