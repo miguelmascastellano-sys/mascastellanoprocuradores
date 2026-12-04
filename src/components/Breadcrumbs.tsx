@@ -20,7 +20,7 @@ const LABELS: Record<string, string> = {
   "/precio-procurador-alicante": "Aranceles en Alicante",
   "/desahucios-alicante": "Desahucios en Alicante",
   "/poder-para-pleitos-procurador": "Poder para pleitos",
-  "/representacion-y-acompanamiento-en-notarias": "Representación en notarías",
+  "/representacion-y-acompanamiento-en-notarias": "Acompañamiento a notarías",
   "/desahucios-benidorm": "Desahucios en Benidorm",
   "/ejecuciones-judiciales-benidorm": "Ejecuciones judiciales en Benidorm",
   "/subastas-judiciales-benidorm": "Subastas judiciales en Benidorm",

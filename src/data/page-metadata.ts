@@ -32,8 +32,8 @@ export const publicMetadata: Record<string, { title: string; description: string
     "description": "Cómo dar poder para pleitos a su procurador: escritura notarial o apud acta, cuándo presentarlo y qué necesita. Llame al 644 206 106."
   },
   "/representacion-y-acompanamiento-en-notarias": {
-    "title": "Representación y acompañamiento en notarías | Procurador",
-    "description": "¿Un procurador puede representarle o acompañarle en una notaría? Qué es posible, qué no y qué sí hacemos: poder para pleitos y actas notariales."
+    "title": "Acompañamiento a notarías en Dénia | Procurador",
+    "description": "Servicio de acompañamiento a notarías en Dénia: su procurador le acompaña en la firma, también para poderes y documentos de su procedimiento. 644 206 106."
   },
   "/ejecuciones-judiciales-alicante": {
     "title": "Ejecuciones judiciales en Alicante | Procurador",

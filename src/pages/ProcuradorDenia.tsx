@@ -9,6 +9,9 @@ const ProcuradorDenia = () => (
     h1="Procuradores en Dénia y la Marina Alta"
     heroSubtitulo="Procurador de los Tribunales con presencia física diaria en el Tribunal de Instancia de Dénia. Representación procesal, notificaciones LexNET inmediatas, desahucios, ejecuciones y subastas judiciales para abogados, empresas y particulares de la Marina Alta. Llame al 644 206 106 o escriba por WhatsApp."
     serviciosTitulo="Servicios de procurador en Dénia y Marina Alta"
+    relatedLinks={[
+      { label: "Acompañamiento a notarías en Dénia", path: "/representacion-y-acompanamiento-en-notarias" },
+    ]}
     serviciosPriority={["representacion", "lexnet", "comunicacion", "plazos", "ejecuciones", "lanzamientos"]}
     autoridadTexto="El despacho se encuentra a escasos minutos del Tribunal de Instancia de Dénia, lo que permite la presentación física de escritos urgentes, la consulta directa de expedientes y la coordinación inmediata con la Oficina Judicial cuando el procedimiento lo exige, incluidos desahucios, ejecuciones y subastas judiciales."
     abogadosTexto="Si su despacho está fuera de la provincia de Alicante, se asume la representación procesal en Dénia con plena seguridad jurídica: control riguroso de plazos, comunicación proactiva tras cada notificación y reporte inmediato de toda resolución relevante al letrado director."

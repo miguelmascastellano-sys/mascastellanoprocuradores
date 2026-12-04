@@ -2,60 +2,70 @@ import ServicioLanding from "@/components/ServicioLanding";
 
 const RepresentacionAcompanamientoNotarias = () => (
   <ServicioLanding
-    badge="Notarías y procedimiento judicial"
-    h1="Representación y acompañamiento en notarías: qué puede hacer un procurador"
-    heroSubtitulo="¿Busca a alguien que le represente o le acompañe en una notaría? Le explicamos con claridad qué puede hacer un procurador, qué se resuelve con un poder notarial y en qué trámites relacionados con un procedimiento judicial sí podemos ayudarle. Llame al 644 206 106."
-    intro="La representación procesal del procurador se ejerce ante los juzgados y tribunales, no en la notaría. Pero notaría y procedimiento judicial se cruzan más de lo que parece: el poder para pleitos, las actas de requerimiento o los documentos que después se aportan al juzgado. Esta guía explica qué ocurre en cada caso."
+    badge="Acompañamiento a notarías en Dénia"
+    h1="Acompañamiento a notarías en Dénia: su procurador a su lado en la firma"
+    heroSubtitulo="¿Tiene que firmar en una notaría de Dénia y prefiere no ir solo? Le acompañamos: el procurador está a su lado durante la firma y se ocupa después de los trámites judiciales que dependan de ese documento. Llame al 644 206 106."
+    intro="Firmar ante notario genera dudas aunque el acto sea sencillo. Más Castellano Procuradores ofrece un servicio de acompañamiento a notarías en Dénia para quien quiere ir con una persona de confianza que conoce los procedimientos y los documentos: en lugar de acudir con un abogado o con un representante, puede acudir con su procurador."
     sections={[
       {
-        h2: "¿Quién puede representarme en una notaría?",
+        h2: "Qué es el servicio de acompañamiento a notarías",
         paragraphs: [
-          "Si no puede acudir a una notaría, puede otorgar un poder notarial a una persona de su confianza para que firme en su nombre. Esa persona actúa como apoderado, dentro de las facultades que usted le haya dado en el poder. No hace falta que sea procurador ni abogado.",
-          "Conviene que el poder describa con precisión el acto que se autoriza. El notario le orientará sobre su redacción."
+          "Es un servicio aparte de la representación procesal. Le acompañamos a la notaría de Dénia en la que va a firmar y estamos a su lado durante todo el acto. Si el documento afecta a un procedimiento judicial, nos ocupamos después de presentarlo.",
+          "El notario sigue siendo quien autoriza el acto y le informa de su alcance. Nuestro acompañamiento no sustituye ese asesoramiento: se suma a él."
         ],
       },
       {
-        h2: "¿Y los expedientes que se tramitan ante notario?",
+        h2: "Para qué trámites puede acompañarle",
         paragraphs: [
-          "Algunos expedientes de jurisdicción voluntaria se tramitan ante notario y están regulados en el Título VII de la Ley del Notariado. En general, en ellos no se exige procurador. Si va a iniciar uno, consulte con el notario si necesita la asistencia de abogado en su caso."
-        ],
-      },
-      {
-        h2: "Dónde sí interviene el procurador en relación con una notaría",
-        paragraphs: [
-          "Estos son los puntos en los que notaría y procedimiento judicial se encuentran y en los que podemos ayudarle:"
+          "El caso más habitual en nuestro despacho es el poder para pleitos a favor del procurador. Para cualquier otro documento notarial, cuéntenos qué va a firmar y le confirmamos si podemos acompañarle."
         ],
         bullets: [
-          "El poder para pleitos otorgado ante notario, que habilita al procurador para representarle en el procedimiento (art. 24 LEC). Le indicamos qué poder necesita y presentamos la copia ante el Tribunal.",
+          "Poder para pleitos, para que el procurador pueda representarle en un procedimiento (art. 24 LEC).",
+          "Otros poderes y documentos notariales: consúltenos su caso."
+        ],
+      },
+      {
+        h2: "¿Y si no puedo ir a la notaría?",
+        paragraphs: [
+          "Si no puede acudir, puede otorgar un poder notarial a la persona de su confianza para que firme en su nombre, dentro de las facultades que usted le dé. No hace falta que sea procurador ni abogado. Conviene que el poder describa con precisión el acto que se autoriza; el notario le orientará sobre su redacción."
+        ],
+      },
+      {
+        h2: "Dónde más se cruzan notaría y procedimiento judicial",
+        paragraphs: [
+          "Más allá del acompañamiento, estos son los puntos en los que podemos ayudarle:"
+        ],
+        bullets: [
+          "El poder para pleitos otorgado ante notario, que habilita al procurador para representarle en el procedimiento. Le indicamos qué poder necesita y presentamos la copia ante el Tribunal.",
           "El acta notarial de requerimiento de pago. En determinadas ejecuciones se puede acompañar a la demanda ejecutiva un acta notarial que acredite que se requirió de pago al deudor al menos diez días antes, y entonces no se practica el requerimiento judicial (art. 581.2 LEC). El acta la otorga el notario; nosotros presentamos después la demanda y la documentación.",
           "Los documentos notariales que se aportan al procedimiento, como escrituras, actas o poderes. Nos encargamos de su presentación electrónica junto con la demanda o el escrito que corresponda."
         ],
       },
       {
-        h2: "¿Acompañan a los clientes a la notaría?",
+        h2: "Cómo contratar el servicio",
         paragraphs: [
-          "No. Atendemos por teléfono y correo electrónico y no acompañamos presencialmente a los clientes a la notaría. Si necesita que alguien le acompañe a firmar, lo habitual es acudir con su abogado o con la persona a la que haya dado poder.",
-          "Lo que sí hacemos es indicarle qué documento necesita para el procedimiento y coordinar con su abogado su presentación ante el juzgado, en Alicante, Benidorm, Dénia, Gandía o en cualquier otro partido judicial de España."
+          "Llame al 644 206 106 o escriba por WhatsApp y cuéntenos qué va a firmar y en qué notaría. Le confirmamos si podemos acompañarle y le damos un presupuesto por escrito antes de empezar."
         ],
       },
     ]}
     faqs={[
-      { q: "¿Un procurador puede representarme en una notaría?", a: "La representación procesal del procurador se ejerce ante los juzgados y tribunales. En una notaría puede actuar en su nombre cualquier persona a la que usted otorgue un poder suficiente. Podemos orientarle sobre el poder que necesita para un procedimiento judicial." },
-      { q: "¿Ofrecen servicio de acompañamiento a notarías?", a: "No. Atendemos por teléfono y correo electrónico y no acompañamos presencialmente a los clientes a la notaría." },
+      { q: "¿Ofrecen servicio de acompañamiento a notarías en Dénia?", a: "Sí. Acompañamos a quien lo desea a las notarías de Dénia durante la firma. Llame al 644 206 106 o escriba por WhatsApp y le confirmamos las condiciones." },
+      { q: "¿Puedo ir con mi procurador a la notaría en lugar de con un abogado o un representante?", a: "Sí, puede acudir acompañado de su procurador. Recuerde que el notario es quien autoriza el acto y le informa de su alcance, y que nuestro acompañamiento no sustituye ese asesoramiento." },
+      { q: "¿Un procurador puede representarme en una notaría?", a: "La representación procesal del procurador se ejerce ante los juzgados y tribunales. En una notaría puede actuar en su nombre cualquier persona a la que usted otorgue un poder suficiente. Si prefiere ir acompañado, ofrecemos el servicio de acompañamiento en Dénia." },
       { q: "¿Qué es un poder para pleitos?", a: "Es el documento por el que la parte confiere su representación al procurador. Puede otorgarse ante notario o apud acta ante el letrado de la Administración de Justicia (art. 24 LEC). Lo explicamos con detalle en nuestra página sobre el poder para pleitos." },
       { q: "¿Para qué sirve un acta notarial de requerimiento de pago?", a: "En determinadas ejecuciones se puede acompañar a la demanda ejecutiva un acta notarial que acredite que se requirió de pago al deudor al menos diez días antes. En ese caso no se practica el requerimiento judicial de pago (art. 581.2 LEC)." },
       { q: "¿Los expedientes ante notario requieren procurador?", a: "En general no. Los expedientes ante notario están regulados en el Título VII de la Ley del Notariado y no exigen procurador." },
-      { q: "¿Puedo otorgar el poder para pleitos en cualquier notaría?", a: "Sí. El poder notarial puede otorgarse en la notaría que más le convenga. Después se presenta una copia ante el Tribunal con el primer escrito del procurador." },
+      { q: "¿Cuánto cuesta el acompañamiento?", a: "Le damos un presupuesto por escrito antes de empezar. Llámenos al 644 206 106 o escriba por WhatsApp y le decimos las condiciones." },
     ]}
-    faqClose="Si necesita un poder para pleitos o tiene dudas sobre la documentación notarial de su procedimiento, llame al 644 206 106 o escriba por WhatsApp."
-    seoTitle="Representación y acompañamiento en notarías | Procurador"
-    seoDescription="¿Un procurador puede representarle o acompañarle en una notaría? Qué es posible, qué no y qué sí hacemos: poder para pleitos y actas notariales."
+    faqClose="Si tiene que firmar en una notaría de Dénia y quiere ir acompañado, llame al 644 206 106 o escriba por WhatsApp."
+    seoTitle="Acompañamiento a notarías en Dénia | Procurador"
+    seoDescription="Servicio de acompañamiento a notarías en Dénia: su procurador le acompaña en la firma, también para poderes y documentos de su procedimiento. 644 206 106."
     canonical="https://mascastellanoprocuradores.com/representacion-y-acompanamiento-en-notarias"
-    schemaName="Representación y acompañamiento en notarías — Más Castellano"
-    schemaDescription="Guía sobre la relación entre notaría y procedimiento judicial: poder para pleitos, actas notariales de requerimiento y documentos que se aportan al juzgado."
+    schemaName="Acompañamiento a notarías en Dénia — Más Castellano"
+    schemaDescription="Servicio de acompañamiento a notarías en Dénia: el procurador acompaña al cliente en la firma y se ocupa de los trámites judiciales que dependan del documento."
     related={[
+      { label: "Procurador en Dénia", path: "/procurador-denia" },
       { label: "Poder para pleitos al procurador", path: "/poder-para-pleitos-procurador" },
-      { label: "Ejecuciones judiciales", path: "/procurador-ejecuciones-judiciales" },
       { label: "Servicios de procurador", path: "/servicios" }
     ]}
   />

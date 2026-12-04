@@ -239,7 +239,11 @@ const Index = () => {
               </ScrollReveal>
             ))}
           </div>
-          <div className="text-center mt-10">
+          <div className="text-center mt-10 flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <Link to="/representacion-y-acompanamiento-en-notarias" className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-gold hover:underline">
+              Acompañamiento a notarías en Dénia
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
             <Link to="/servicios" className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-foreground hover:text-gold transition-colors">
               Ver todos los servicios y la cobertura territorial
               <ArrowRight className="h-3.5 w-3.5" />

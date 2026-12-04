@@ -39,6 +39,12 @@ const compromisos = [
 
 const services = [
   {
+    icon: MapPin,
+    title: "Acompañamiento a notarías en Dénia",
+    summary: "El procurador le acompaña en la firma, en lugar de ir con un abogado o un representante.",
+    details: "Servicio independiente de la representación procesal: le acompañamos a la notaría de Dénia durante la firma y, si el documento afecta a un procedimiento judicial, nos ocupamos después de presentarlo.",
+  },
+  {
     icon: Scale,
     title: "Representación Procesal",
     summary: "Representación técnica ante Juzgados y Tribunales de todos los órdenes jurisdiccionales.",

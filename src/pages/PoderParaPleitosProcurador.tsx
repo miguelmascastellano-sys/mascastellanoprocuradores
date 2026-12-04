@@ -41,7 +41,7 @@ const PoderParaPleitosProcurador = () => (
       {
         h2: "¿Y la representación en una notaría?",
         paragraphs: [
-          "La representación procesal del procurador se ejerce ante los juzgados y tribunales. Los expedientes que se tramitan ante notario, regulados en el Título VII de la Ley del Notariado, no exigen procurador. Si necesita que otra persona firme por usted en una notaría, eso se hace con un poder notarial a favor de quien usted elija. Podemos orientarle sobre el poder que necesita para un procedimiento judicial, que es lo que sí corresponde a un procurador."
+          "La representación procesal del procurador se ejerce ante los juzgados y tribunales. Los expedientes que se tramitan ante notario, regulados en el Título VII de la Ley del Notariado, no exigen procurador. Si necesita que otra persona firme por usted en una notaría, eso se hace con un poder notarial a favor de quien usted elija. Podemos orientarle sobre el poder que necesita para un procedimiento judicial, que es lo que sí corresponde a un procurador. Si prefiere ir acompañado a la notaría, ofrecemos un servicio de acompañamiento a notarías en Dénia."
         ],
       },
       {
@@ -56,7 +56,7 @@ const PoderParaPleitosProcurador = () => (
       { q: "¿Qué es el apud acta?", a: "Es el otorgamiento del poder mediante comparecencia ante el letrado de la Administración de Justicia de una oficina judicial, en persona o por vía electrónica en la sede judicial. No requiere escritura notarial." },
       { q: "¿Qué diferencia hay entre poder general y poder especial?", a: "El poder general para pleitos cubre los actos procesales habituales del procedimiento (art. 25 LEC). Algunos actos requieren un poder especial. Su abogado y nosotros revisamos qué necesita en su caso." },
       { q: "¿Existe la representación procesal en una notaría?", a: "La representación procesal del procurador se ejerce ante los juzgados y tribunales. Los expedientes ante notario no exigen procurador. Para firmar por usted en una notaría se utiliza un poder notarial a favor de la persona que usted elija." },
-      { q: "¿Pueden acompañarme a la notaría?", a: "Atendemos por teléfono y correo, por lo que no acompañamos presencialmente a los clientes. Le indicamos qué poder necesita, le facilitamos el texto y coordinamos con su abogado la presentación de la copia ante el Tribunal." },
+      { q: "¿Pueden acompañarme a la notaría?", a: "Sí, en las notarías de Dénia: ofrecemos un servicio de acompañamiento a notarías. Para otras localidades, le indicamos qué poder necesita, le facilitamos el texto y coordinamos con su abogado la presentación de la copia ante el Tribunal." },
       { q: "¿Cuánto cuesta otorgar el poder?", a: "El coste del poder notarial lo fija la notaría ante la que se otorga, que le informará al solicitarlo. Nosotros le damos antes de empezar un presupuesto por escrito de nuestros derechos." },
     ]}
     faqClose="Si su abogado le ha pedido un poder para pleitos y quiere resolverlo sin errores, llame al 644 206 106 o escriba por WhatsApp y le decimos qué necesita."
@@ -68,7 +68,7 @@ const PoderParaPleitosProcurador = () => (
     related={[
       { label: "Servicios de procurador", path: "/servicios" },
       { label: "Procurador en Alicante", path: "/procurador-alicante" },
-      { label: "Representación en notarías", path: "/representacion-y-acompanamiento-en-notarias" },
+      { label: "Acompañamiento a notarías en Dénia", path: "/representacion-y-acompanamiento-en-notarias" },
       { label: "Procurador nacional", path: "/procurador-nacional-espana" }
     ]}
   />
